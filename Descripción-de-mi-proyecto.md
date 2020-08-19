@@ -14,3 +14,7 @@ sólo tendremos 3 tabla para no complicarnos, son:
 A) Usuarios
 B) Ventas
 C) Productos
+
+9: el URL del hosting de la página web
+
+https://www.000webhost.com/members/website/sistemaventafinal
